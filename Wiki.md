@@ -16,7 +16,7 @@ El joc té cinc classes principals: GameScene, Enemy, Turret, Bullet i PauseMenu
 >Representa una torreta en el joc. Aquesta classe hereta de la classe _Phaser.GameObjects.Image_, que permet mostrar una imatge de la torreta en el joc. Aquesta classe té un mètode _fire_ que dispara una bala cap a l'enemic més proper dins del seu rang i _findNearestEnemy_ per trobar l'enemic més proper dins del rang de la torreta.
 
 * Bullet
->Representa una bala en el joc. Aquesta classe hereta de la classe _Phaser.GameObjects.Image_, que permet mostrar una imatge de la bala en el joc, té un mètode _fire_ que mou la bala cap al seu objectiu. Quan la bala arriba al seu objectiu, redueix la salut de l'enemic, i `update` per moure la bala i comprovar si ha arribat al seu objectiu. Si la bala arriba al seu objectiu, es crida al mètode _hit_ de l'enemic per reduir la seva salut.
+>Representa una bala en el joc. Aquesta classe hereta de la classe _Phaser.GameObjects.Image_, que permet mostrar una imatge de la bala en el joc, té un mètode _fire_ que mou la bala cap al seu objectiu. Quan la bala arriba al seu objectiu, redueix la salut de l'enemic, i _update_ per moure la bala i comprovar si ha arribat al seu objectiu. Si la bala arriba al seu objectiu, es crida al mètode _hit_ de l'enemic per reduir la seva salut.
 
 * PauseMenu
 >Representa el menú de pausa del joc. Aquesta classe hereta de la classe _Phaser.Scene_, que permet crear una escena separada per al menú de pausa, té un mètode _resumeGame_ que reprèn l'escena del joc quan el jugador prem el botó "RESUME" o la tecla "P".
